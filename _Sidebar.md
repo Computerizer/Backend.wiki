@@ -1,1 +1,1 @@
-Check us out on:
+Stay computerized 
