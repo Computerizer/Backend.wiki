@@ -1,7 +1,7 @@
 # Backend 
 
 ## Django
-<img src='https://www.djangoproject.com/m/img/logos/django-logo-negative.png' width=200/>  
+<img src='https://www.djangoproject.com/m/img/logos/django-logo-negative.png' width=200/>    
 Is used to manage our internal APIs (DRF) and user authentication infrastructure.  
 Our Business Logic is also written in python using the Django framework.  
 
